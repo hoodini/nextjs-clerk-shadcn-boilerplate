@@ -25,7 +25,9 @@
       "Bash(curl:*)",
       "Bash(del:*)",
       "Bash(rm:*)",
-      "Bash(npm ls:*)"
+      "Bash(npm ls:*)",
+      "Bash(npx shadcn@latest init:*)",
+      "Bash(npx shadcn@latest add:*)"
     ],
     "deny": []
   }
