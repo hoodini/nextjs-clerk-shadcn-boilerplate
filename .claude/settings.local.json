@@ -24,7 +24,8 @@
       "Bash(node:*)",
       "Bash(curl:*)",
       "Bash(del:*)",
-      "Bash(rm:*)"
+      "Bash(rm:*)",
+      "Bash(npm ls:*)"
     ],
     "deny": []
   }
