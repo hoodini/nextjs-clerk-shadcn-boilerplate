@@ -12,7 +12,12 @@
       "Bash(npm install)",
       "Bash(npx next:*)",
       "Bash(npm install:*)",
-      "Bash(npm run dev:*)"
+      "Bash(npm run dev:*)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm rebuild:*)",
+      "Bash(dir:*)",
+      "Bash(copy:*)",
+      "Bash(cp:*)"
     ],
     "deny": []
   }
