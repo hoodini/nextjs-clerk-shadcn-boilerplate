@@ -17,7 +17,14 @@
       "Bash(npm rebuild:*)",
       "Bash(dir:*)",
       "Bash(copy:*)",
-      "Bash(cp:*)"
+      "Bash(cp:*)",
+      "Bash(rmdir:*)",
+      "Bash(rd:*)",
+      "Bash(powershell:*)",
+      "Bash(node:*)",
+      "Bash(curl:*)",
+      "Bash(del:*)",
+      "Bash(rm:*)"
     ],
     "deny": []
   }
